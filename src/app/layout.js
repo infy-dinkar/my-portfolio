@@ -2,6 +2,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "sonner";
 import SmoothScroll from "@/components/SmoothScroll";
+import MotionProvider from "@/components/MotionProvider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -16,19 +17,19 @@ const geistMono = Geist_Mono({
 export const metadata = {
   metadataBase: new URL('https://dinkarthakur.com'),
   title: {
-    default: "Dinkar Thakur | Data Scientist & AI Engineer",
+    default: "Dinkar Thakur | AI/ML Engineer",
     template: "%s | Dinkar Thakur"
   },
-  description: "Portfolio of Dinkar Thakur - Data Scientist, AI Engineer & Full Stack Developer specializing in Machine Learning, Deep Learning, and Web Development.",
-  keywords: ["Data Scientist", "AI Engineer", "Machine Learning", "Deep Learning", "Web Development", "Portfolio", "Dinkar Thakur"],
+  description: "Dinkar Thakur is an AI/ML Engineer working on LLM fine-tuning, clinical NLP, healthcare AI and computer vision. IIT Guwahati, Data Science & AI.",
+  keywords: ["AI Engineer", "ML Engineer", "LLM Fine-Tuning", "Healthcare AI", "Computer Vision", "RAG", "Dinkar Thakur"],
   authors: [{ name: "Dinkar Thakur" }],
   creator: "Dinkar Thakur",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "https://dinkarthakur.com",
-    title: "Dinkar Thakur | Data Scientist & AI Engineer",
-    description: "Portfolio of Dinkar Thakur - Data Scientist, AI Engineer & Full Stack Developer.",
+    title: "Dinkar Thakur | AI/ML Engineer",
+    description: "AI/ML Engineer working on LLM fine-tuning, healthcare AI and computer vision.",
     siteName: "Dinkar Thakur Portfolio",
     images: [
       {
@@ -41,8 +42,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dinkar Thakur | Data Scientist & AI Engineer",
-    description: "Portfolio of Dinkar Thakur - Data Scientist, AI Engineer & Full Stack Developer.",
+    title: "Dinkar Thakur | AI/ML Engineer",
+    description: "AI/ML Engineer working on LLM fine-tuning, healthcare AI and computer vision.",
     images: ["/profile.jpg"],
   },
   icons: {
@@ -56,7 +57,7 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <MotionProvider>{children}</MotionProvider>
         <Toaster position="top-center" richColors />
         <SmoothScroll />
       </body>

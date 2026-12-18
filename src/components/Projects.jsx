@@ -40,6 +40,7 @@ function ProjectCard({ project, index }) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: index * 0.1 }}
+            whileHover={{ y: -6, transition: { duration: 0.25 } }}
             className="flex flex-col md:flex-row w-full bg-white rounded-[32px] overflow-hidden shadow-lg border border-slate-100 hover:shadow-xl transition-shadow duration-300"
         >
             {/* Left Image Section - Blue background */}
@@ -109,6 +110,16 @@ function ProjectCard({ project, index }) {
                             className="flex items-center gap-1 text-red-500 font-bold font-mono text-sm hover:text-blue-600 transition-colors group"
                         >
                             Live Demo
+                            <Plus className="w-4 h-4 transition-transform group-hover:rotate-90" />
+                        </Link>
+                    )}
+                    {project.website && (
+                        <Link
+                            href={project.website}
+                            target="_blank"
+                            className="flex items-center gap-1 text-red-500 font-bold font-mono text-sm hover:text-blue-600 transition-colors group"
+                        >
+                            Website
                             <Plus className="w-4 h-4 transition-transform group-hover:rotate-90" />
                         </Link>
                     )}

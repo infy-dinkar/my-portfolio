@@ -21,9 +21,9 @@ export default function Navbar() {
 
     const navLinks = [
         { name: "About", href: "#about" },
-        { name: "Skills", href: "#skills" },
         { name: "Experience", href: "#experience" },
         { name: "Projects", href: "#projects" },
+        { name: "Skills", href: "#skills" },
         { name: "Contact", href: "#contact" },
     ];
 
@@ -54,7 +54,7 @@ export default function Navbar() {
                         </Link>
                     ))}
                     <a
-                        href="/resume-dataAnalyst.pdf"
+                        href={DATA.resume}
                         className="px-6 py-2 bg-blue-600 hover:bg-red-500 border border-blue-600 hover:border-red-500 rounded-full text-white text-sm font-semibold transition-all duration-300 shadow-md hover:shadow-red-200"
                         target="_blank"
                         rel="noopener noreferrer"

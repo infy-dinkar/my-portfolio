@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { DATA } from "@/lib/data";
 import { ArrowRight, Github, Linkedin, Mail, Youtube, Users, PlayCircle } from "lucide-react";
 import Image from "next/image";
+import RotatingTitle from "@/components/RotatingTitle";
 
 export default function Hero() {
     return (
@@ -19,19 +20,34 @@ export default function Hero() {
                     transition={{ duration: 0.8 }}
                     className="space-y-6"
                 >
-                    <div className="inline-block px-4 py-2 rounded-full border border-blue-200 bg-blue-50 backdrop-blur-sm text-sm font-medium text-blue-600">
-                        👋 Welcome to my portfolio
+                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-blue-200 bg-blue-50 backdrop-blur-sm text-sm font-medium font-mono text-blue-600">
+                        <span className="relative flex h-2 w-2">
+                            <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping" />
+                            <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
+                        </span>
+                        Building production AI for healthcare · IIT Guwahati &apos;27
                     </div>
 
                     <h1 className="text-5xl md:text-7xl font-bold tracking-tight text-slate-900">
                         Hi, I&apos;m <br />
-                        <span className="text-red-500 inline-block hover:scale-105 transition-transform duration-300 cursor-default">
-                            {DATA.name}
+                        <span className="text-red-500 inline-block hover:scale-105 transition-transform duration-300 cursor-default" aria-label={DATA.name}>
+                            {DATA.name.split("").map((ch, i) => (
+                                <motion.span
+                                    key={i}
+                                    aria-hidden="true"
+                                    initial={{ opacity: 0, y: 30 }}
+                                    animate={{ opacity: 1, y: 0 }}
+                                    transition={{ delay: 0.4 + i * 0.04, duration: 0.4, ease: "easeOut" }}
+                                    className="inline-block"
+                                >
+                                    {ch === " " ? " " : ch}
+                                </motion.span>
+                            ))}
                         </span>
                     </h1>
 
                     <div className="h-10 text-2xl md:text-3xl font-medium text-slate-500">
-                        {DATA.title}
+                        <RotatingTitle items={DATA.roles} />
                     </div>
 
                     <p className="text-lg text-slate-600 max-w-lg leading-relaxed">
@@ -41,7 +57,7 @@ export default function Hero() {
                     <div className="flex items-center gap-4 pt-4">
                         <a
                             href="#contact"
-                            className="px-8 py-3 bg-blue-600 text-white font-semibold rounded-full hover:bg-red-500 transition-colors flex items-center gap-2 group shadow-lg hover:shadow-red-200"
+                            className="shine px-8 py-3 bg-blue-600 text-white font-semibold rounded-full hover:bg-red-500 hover:-translate-y-0.5 transition-all duration-300 flex items-center gap-2 group shadow-lg hover:shadow-red-200"
                         >
                             Contact Me
                             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -51,7 +67,7 @@ export default function Hero() {
                                 href={DATA.social.github}
                                 target="_blank"
                                 rel="noreferrer"
-                                className="p-3 border border-blue-200 rounded-full hover:bg-blue-600 hover:text-white hover:border-blue-600 transition-all text-slate-600"
+                                className="p-3 border border-blue-200 rounded-full hover:bg-blue-600 hover:text-white hover:border-blue-600 hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-100 transition-all duration-300 text-slate-600"
                             >
                                 <Github className="w-5 h-5" />
                             </a>
@@ -59,13 +75,13 @@ export default function Hero() {
                                 href={DATA.social.linkedin}
                                 target="_blank"
                                 rel="noreferrer"
-                                className="p-3 border border-blue-200 rounded-full hover:bg-blue-600 hover:text-white hover:border-blue-600 transition-all text-slate-600"
+                                className="p-3 border border-blue-200 rounded-full hover:bg-blue-600 hover:text-white hover:border-blue-600 hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-100 transition-all duration-300 text-slate-600"
                             >
                                 <Linkedin className="w-5 h-5" />
                             </a>
                             <a
                                 href="#contact"
-                                className="p-3 border border-blue-200 rounded-full hover:bg-red-500 hover:text-white hover:border-red-500 transition-all text-slate-600"
+                                className="p-3 border border-blue-200 rounded-full hover:bg-red-500 hover:text-white hover:border-red-500 hover:-translate-y-1 hover:shadow-lg hover:shadow-red-100 transition-all duration-300 text-slate-600"
                             >
                                 <Mail className="w-5 h-5" />
                             </a>
@@ -79,10 +95,11 @@ export default function Hero() {
                         rel="noreferrer"
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.8, delay: 0.4 }}
-                        className="flex items-start gap-4 p-4 rounded-2xl border border-red-100 bg-red-50 hover:bg-red-500 group transition-all duration-300 hover:shadow-lg hover:shadow-red-100 hover:border-red-300 max-w-lg cursor-pointer"
+                        transition={{ duration: 0.8, delay: 0.9 }}
+                        whileHover={{ y: -4, transition: { duration: 0.25 } }}
+                        className="shine flex items-start gap-4 p-4 rounded-2xl border border-red-100 bg-red-50 hover:bg-red-500 group transition-all duration-300 hover:shadow-lg hover:shadow-red-100 hover:border-red-300 max-w-lg cursor-pointer"
                     >
-                        <div className="p-2.5 bg-red-500 group-hover:bg-white rounded-xl flex-shrink-0 transition-colors">
+                        <div className="soft-ping p-2.5 bg-red-500 group-hover:bg-white rounded-xl flex-shrink-0 transition-all duration-300 group-hover:scale-110 group-hover:-rotate-6">
                             <Youtube className="w-6 h-6 text-white group-hover:text-red-500 transition-colors" />
                         </div>
                         <div className="flex-1 min-w-0">
@@ -119,8 +136,18 @@ export default function Hero() {
                     transition={{ duration: 0.8, delay: 0.2 }}
                     className="relative block"
                 >
-                    <div className="relative w-full aspect-square max-w-md mx-auto">
+                    <motion.div
+                        animate={{ y: [0, -12, 0] }}
+                        transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+                        className="relative w-full aspect-square max-w-md mx-auto flex items-center justify-center"
+                    >
                         <div className="absolute inset-0 bg-gradient-to-tr from-blue-200/60 to-red-200/40 rounded-full blur-2xl opacity-70" />
+                        <motion.div
+                            aria-hidden="true"
+                            animate={{ rotate: 360 }}
+                            transition={{ duration: 40, repeat: Infinity, ease: "linear" }}
+                            className="absolute w-[22rem] h-[22rem] md:w-[26rem] md:h-[26rem] rounded-full border-2 border-dashed border-blue-300/70"
+                        />
                         <div className="relative w-80 h-80 md:w-96 md:h-96 rounded-full overflow-hidden border-4 border-blue-200 hover:border-red-400 transition-colors mx-auto duration-500 shadow-2xl">
                             <Image
                                 src="/profile.jpg"
@@ -129,7 +156,7 @@ export default function Hero() {
                                 className="object-cover"
                             />
                         </div>
-                    </div>
+                    </motion.div>
                 </motion.div>
             </div>
         </section>

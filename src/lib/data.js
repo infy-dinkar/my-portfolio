@@ -1,49 +1,67 @@
 export const DATA = {
   name: "Dinkar Thakur",
-  title: "Data Scientist & AI Engineer",
+  title: "AI/ML Engineer",
+  roles: ["AI/ML Engineer", "LLM Fine-Tuning", "Healthcare AI", "Computer Vision", "Agentic AI"],
   email: "dinkarthakur120@gmail.com",
   phone: "+91 7766961686",
-  location: "Yello Living, Extension Road, Pattandur Agrahara, Bengluru, 560066",
+  location: "Bengaluru, India",
+  resume: "/Dinkar_Thakur_Resume.pdf",
   social: {
     github: "https://github.com/infy-dinkar",
     linkedin: "https://www.linkedin.com/in/dinkarthakur5197",
-    twitter: "", // Not provided
     youtube: "https://www.youtube.com/@NeuralMinds3",
   },
   youtubeChannel: {
     name: "NeuralMinds",
     url: "https://www.youtube.com/@NeuralMinds3",
-    description: "Trained learners in Data Science, AI/ML and Mathematics using practical, hands-on methods as initial co-founder and mentor.",
+    description:
+      "Trained learners in Data Science, AI/ML and Mathematics through practical, hands-on teaching as initial co-founder and mentor.",
     subscribers: "200+",
     videos: "50+",
   },
-  about: "Data Science and Artificial Intelligence undergraduate at IIT Guwahati'27.AI Engineer focus on creating scalable,impactful products using GenAI,Deep Learning and ML",
+  about:
+    "AI Engineer working across GenAI, Agentic AI, LLM fine-tuning and computer vision. I build production AI end to end, from GPU training and data pipelines to healthcare AI products. Data Science & AI at IIT Guwahati'27.",
   education: [
     {
       institution: "IIT GUWAHATI",
       degree: "B.Sc in Data Science and Artificial Intelligence",
       year: "2023-2027",
       score: "",
-    },
-    {
-      institution: "SRI CHAITANYA TECHNO SCHOOL",
-      degree: "Intermediate",
-      year: "",
-      score: "94.2%",
-    },
-    {
-      institution: "GYAN NIKETAN VVC",
-      degree: "High School",
-      year: "",
-      score: "93.2%",
+      coursework:
+        "Coursework: Generative AI, Agentic AI, Model Fine-Tuning, Deep Learning, Machine Learning, Statistics, Linear Algebra, Data Structures & Algorithms (Java).",
     },
   ],
   experience: [
     {
-      company: "Freelance",
-      role: "AI & ML Engineer",
-      period: "Nov 2024 - Present",
-      description: "Working on various AI/ML projects involving model training, evaluation, and deployment.",
+      company: "Cadabam's Group (Cadabam's Healthcare)",
+      role: "AI Engineer Intern",
+      logo: "/logos/cadabams.png",
+      period: "Sep 2026 - Present",
+      description:
+        "Designing, building and deploying AI healthcare products (MotionLens / EXAR), owning system architecture, algorithms and optimisation. Engineered custom algorithms using mathematical modelling and patient-specific biomechanical calibration, with adaptive exercise logic built from scratch to reduce rehabilitation injury risk. Lead client pitches, live demos and technical product briefings.",
+    },
+    {
+      company: "Laryaa Technologies",
+      role: "AI/ML Engineering Intern",
+      logo: "/logos/laryaa.png",
+      period: "Mar 2026 - Dec 2026",
+      description:
+        "Independently fine-tuned transformer models on AWS EC2 GPU instances, owning infrastructure, training configs, evaluation and benchmarking. Built end-to-end ML data pipelines for synthetic data generation, annotation and dataset curation. Worked on multi-domain LLM fine-tuning, clinical NER, PII detection and AI safety classification, and configured Docker-based EMR, LIS and PACS environments.",
+    },
+    {
+      company: "IAVerse (SSLB Futuristic Technologies), Kolkata",
+      role: "AI Intern",
+      logo: "/logos/iaverse.png",
+      period: "Apr 2026 - Sep 2026",
+      description:
+        "Integrated ML algorithms and OpenCV-based computer vision pipelines into healthcare technology products, working across algorithm optimisation, model integration, testing and deployment.",
+    },
+    {
+      company: "Sisya EdTech Pvt. Ltd.",
+      role: "Physics Teacher",
+      period: "May 2025 - Jul 2025",
+      description:
+        "Taught Physics to Classes 6-10 through live and recorded lectures, building foundational concepts for JEE and NEET preparation and creating content for YouTube and digital platforms.",
     },
   ],
   skills: [
@@ -51,104 +69,102 @@ export const DATA = {
       id: "01",
       title: "Generative AI & LLMs",
       items: [
+        "LLM Fine-Tuning",
+        "Hugging Face Transformers",
+        "Agentic AI",
         "LangChain",
-        "Ollama",
-        "HuggingFace",
-        "Groq",
         "RAG",
+        "Prompt Engineering",
+        "OpenAI APIs",
+        "LLaMA APIs",
+        "FAISS",
+        "ChromaDB",
+        "Vector Databases",
       ],
       description:
-        "Experienced in chatbot development, RAG workflows, AI agents, prompt engineering, and fine-tuning LLMs for domain-specific applications.",
+        "Fine-tuning and evaluating transformer models, building RAG systems and agentic workflows over domain-specific data.",
     },
     {
       id: "02",
-      title: "AI-ML",
+      title: "Machine Learning & Deep Learning",
       items: [
-        "Supervised Learning",
-        "Unsupervised Learning",
-        "Neural Networks",
-        "CNNs",
-        "TensorFlow",
-        "Keras",
         "PyTorch",
-        "Scikit-Learn",
-        "Pandas",
-        "NumPy",
+        "TensorFlow",
+        "Scikit-learn",
+        "CNNs",
+        "NLP",
+        "NER",
+        "PII Detection",
+        "Feature Engineering",
+        "Model Evaluation",
       ],
       description:
-        "Strong understanding of machine learning algorithms, deep learning architectures, and model evaluation techniques.",
+        "Training, evaluating and optimising models across NLP and vision, from classical ML to deep architectures.",
     },
     {
       id: "03",
-      title: "Visualization & BI Tools",
-      items: ["Power BI", "Excel", "Matplotlib", "Seaborn"],
+      title: "Computer Vision",
+      items: ["OpenCV", "YOLOv8", "DeepFace", "Pose Estimation", "Model Quantization"],
       description:
-        "Proficient in creating interactive dashboards and visualizing complex datasets to drive business insights.",
+        "Real-time detection, recognition and tracking pipelines tuned for throughput with GPU acceleration and quantization.",
     },
     {
       id: "04",
-      title: "Deployment",
-      items: [
-        "AWS",
-        "Microsoft Azure",
-      ],
+      title: "Cloud, MLOps & Deployment",
+      items: ["AWS EC2", "GPU Computing", "Docker", "Flask", "Streamlit", "Git", "Model Deployment"],
       description:
-        "Intermediate in deploying AI/ML applications and cloud services using AWS and Microsoft Azure platforms.",
+        "Running GPU training workloads on AWS and shipping models as containerised, production-ready services.",
     },
     {
       id: "05",
-      title: "Development, Web & Version Control",
+      title: "Data Engineering",
       items: [
-        "Python",
-        "Java",
+        "ML Data Pipelines",
+        "Synthetic Data Generation",
+        "Data Annotation",
+        "Dataset Curation",
+        "Pandas",
+        "NumPy",
         "SQL",
-        "MySQL",
-        "VS Code",
-        "Jupyter Notebook",
-        "Google Colab",
-        "Git",
-        "GitHub",
       ],
       description:
-        "Intermediate in software development, database management and experienced in git and using modern tools",
+        "Designing the data layer behind models: generation, annotation, curation and validation at pipeline scale.",
     },
     {
       id: "06",
-      title: "n8n Automation",
-      items: [
-        "n8n",
-      ],
-      description:
-        "Intermediate in automation",
+      title: "Languages",
+      items: ["Python", "SQL", "Java"],
+      description: "Python for ML systems, SQL for data work, Java for data structures and algorithms.",
     },
   ],
   projects: [
     {
+      title: "MotionLens",
+      tagline: "Markerless Clinical Biomechanics @ Cadabam's",
+      description: "AI platform that turns a single camera into a gait and joint-motion lab for clinics, hospitals and universities: real-time pose estimation in the browser, 19 assessment modules and clinical PDF reports, plus game-based rehab exercises. I worked on the core algorithms, including biomechanical calibration and adaptive exercise logic built from first principles.",
+      tech: ["Pose Estimation", "MediaPipe", "BlazePose", "Biomechanics", "Mathematical Modelling"],
+      link: "https://lab2.exar.fit",
+      website: "https://exar.fit",
+      github: "",
+      image: "/motionlens.png"
+    },
+    {
       title: "AstroBot",
       tagline: "AI Chatbot for Space & Weather Data",
-      description: "Built a domain-specific chatbot for ISRO's MOSDAC data with natural-language querying for satellites, missions, and weather. Integrated 1000+ documents into an Llama-3.1 RAG pipeline. Added speech-to-text, conversational memory, and PDF export.",
-      tech: ["LangChain", "RAG", "LLaMA-3.1", "FAISS", "Flask", "Web Crawling"],
+      description: "Domain-specific GenAI chatbot for ISRO's MOSDAC data with natural-language querying for satellites, missions and real-time weather. RAG over 1,000+ crawled ISRO documents using FAISS and LLaMA-3.1 (Groq), with multi-source pipelines across ISRO, NASA and live weather APIs. Ships speech-to-text, persistent chat history and one-click PDF reports.",
+      tech: ["LangChain", "RAG", "LLaMA-3.1", "FAISS", "Flask", "SQLite", "Web Crawling"],
       link: "#",
       github: "https://github.com/infy-dinkar/AstroBot",
       image: "/astro-bot-new.png"
     },
     {
-      title: "Face-Recognition",
-      tagline: "Multi-Video Tracking System",
-      description: "This project is designed for detecting and tracking a specific person across multiple videos. It extracts the number of times they appear and calculates the total duration of their presence in each video.",
-      tech: ["Python", "Opencv", "deepface", "torch", "ultralytics", "YOLOv8"],
+      title: "Image Recognition",
+      tagline: "Real-time Multi-person Face Recognition",
+      description: "Real-time multi-person facial recognition with 92% accuracy using YOLOv8 and DeepFace. Temporal frame sampling and GPU acceleration gave a 40% throughput gain, a custom temporal clustering algorithm cut false positives by 35%, and multi-threading with model quantization brought processing to 3.2s per video minute.",
+      tech: ["Python", "OpenCV", "YOLOv8", "DeepFace", "PyTorch"],
       link: "#",
       github: "https://github.com/infy-dinkar/Face-Recognition",
       image: "/face-tracking-new.png"
-    },
-    {
-      title: "Momenta Audio Deepfake Detection",
-      tagline: "Voice Authenticity Analysis",
-      description: "Audio deepfakes pose a growing threat to digital trust, with AI-generated voices being used for misinformation, fraud, and other malicious activities.",
-      tech: ["Deep Learning", "Audio Processing", "Flask"],
-      link: "#",
-      github: "https://github.com/infy-dinkar/Momenta-Audio-Deepfake-Detection",
-      image: "/audio-deepfake-new.png"
     }
   ],
 };
